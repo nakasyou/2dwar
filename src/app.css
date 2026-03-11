@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+}
+
+/* Ensure native form controls are readable on dark UI. */
+.ui-select {
+  color-scheme: dark;
+}
+
+.ui-select option {
+  background-color: rgb(9 9 11);
+  color: white;
+}
